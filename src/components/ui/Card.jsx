@@ -40,7 +40,6 @@ const handleChosePlayer = () => {
                     <p>{player.battingStyle}</p>
                     <p className='text-right'>{player.bowlingStyle}</p>
                 </div>
-                
                 <div className="card-actions justify-between items-center">
                     <p className='font-semibold'>Price: {player.price}</p>
                 <button className="btn" onClick={handleChosePlayer} 

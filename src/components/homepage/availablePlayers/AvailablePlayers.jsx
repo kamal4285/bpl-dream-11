@@ -1,6 +1,6 @@
 import React from 'react';
 import { FaFlag, FaUserAlt } from 'react-icons/fa';
-import Card from '../../ui/Card'
+import CardDesign from '../../ui/CardDesign';
 
 const AvailablePlayers = ({players,coin, setCoin}) => {
     console.log(players)
@@ -10,7 +10,7 @@ const AvailablePlayers = ({players,coin, setCoin}) => {
 
 
         {players.map((player, index) => {
-            return <Card key={index} player={player} setCoin={setCoin} coin={coin}></Card>})
+            return <CardDesign key={index} player={player} setCoin={setCoin} coin={coin}></CardDesign>})
         }
 
         
