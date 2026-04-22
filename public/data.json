@@ -1,0 +1,122 @@
+[
+  {
+    "playerName": "Virat Kohli",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "rating": 9.5,
+    "price": 15000,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "playerImage": "https://i.ibb.co.com/TMMtFP6c/Virat-Kohli.jpg"
+  },
+  {
+    "playerName": "Joe Root",
+    "playerCountry": "England",
+    "playerType": "Batsman",
+    "rating": 9.2,
+    "price": 14000,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm off break",
+    "playerImage": "https://i.ibb.co.com/gbMK4gpx/o9de3an4-joe-root-625x300-26-July-25.webp"
+  },
+  {
+    "playerName": "Kane Williamson",
+    "playerCountry": "New Zealand",
+    "playerType": "Batsman",
+    "rating": 9.1,
+    "price": 13500,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm off break",
+    "playerImage": "https://i.ibb.co.com/TBmYzWRg/photo.avif"
+  },
+  {
+    "playerName": "Babar Azam",
+    "playerCountry": "Pakistan",
+    "playerType": "Batsman",
+    "rating": 9.3,
+    "price": 14500,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm off break",
+    "playerImage": "https://i.ibb.co.com/fztj29pj/1773205615139-babarazamdrasticstep.webp"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 9.4,
+    "price": 16000,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Slow left-arm orthodox",
+    "playerImage": "https://i.ibb.co.com/ZRH764vH/image-115605-1678807950.jpg"
+  },
+  {
+    "playerName": "Steve Smith",
+    "playerCountry": "Australia",
+    "playerType": "Batsman",
+    "rating": 9.0,
+    "price": 13800,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm leg break",
+    "playerImage": "https://i.ibb.co.com/kg98tN7L/smith-rates-his-century-in-the-2015-world-cup-semifinal-against-india-as-his-best-knock.webp"
+  },
+  {
+    "playerName": "David Warner",
+    "playerCountry": "Australia",
+    "playerType": "Batsman",
+    "rating": 8.8,
+    "price": 13000,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm leg break",
+    "playerImage": "https://i.ibb.co.com/hJ8kxLyc/9c892609c6ae6b95b6bb6dbe1fd224c8.avif"
+  },
+  {
+    "playerName": "Ben Stokes",
+    "playerCountry": "England",
+    "playerType": "All-rounder",
+    "rating": 9.1,
+    "price": 15500,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "playerImage": "https://i.ibb.co.com/C3TqyjWL/6371c8bbed80d.jpg"
+  },
+  {
+    "playerName": "Rohit Sharma",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "rating": 9.0,
+    "price": 14200,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm off break",
+    "playerImage": "https://i.ibb.co.com/6R2YnqZX/Sharma.jpg"
+  },
+  {
+    "playerName": "Jasprit Bumrah",
+    "playerCountry": "India",
+    "playerType": "Bowler",
+    "rating": 9.3,
+    "price": 14800,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "playerImage": "https://i.ibb.co.com/XZ1nJ2Y0/Jasprit-Bumrah-Roston-Chase-20260305102957-20260307085606.avif"
+  },
+  {
+    "playerName": "Trent Boult",
+    "playerCountry": "New Zealand",
+    "playerType": "Bowler",
+    "rating": 8.9,
+    "price": 13200,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Left-arm fast-medium",
+    "playerImage": "https://i.ibb.co.com/WN8hx1z3/trent-boult-new-zealand-test-cricket-5401631.jpg"
+  },
+  {
+    "playerName": "Jos Buttler",
+    "playerCountry": "England",
+    "playerType": "Wicketkeeper",
+    "rating": 9.0,
+    "price": 14000,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "N/A",
+    "playerImage": "https://i.ibb.co.com/5h9cq3B6/eqod4ll8-jos-buttler-vs-india-afp-625x300-10-November-22.webp"
+  }
+]
